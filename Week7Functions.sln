@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week7Functions", "Week7Functions\Week7Functions.csproj", "{5FFEF1D8-7574-4516-9D5F-7B1F9CEFA017}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculatorWithFunctions", "CalculatorWithFunctions\CalculatorWithFunctions.csproj", "{3E9A764B-99D8-4C02-A211-6586A2469628}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DisplayArrayElementsFunction", "DisplayArrayElementsFunction\DisplayArrayElementsFunction.csproj", "{4B461145-5DFD-43DC-BE15-8FF70808E225}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5FFEF1D8-7574-4516-9D5F-7B1F9CEFA017}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FFEF1D8-7574-4516-9D5F-7B1F9CEFA017}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FFEF1D8-7574-4516-9D5F-7B1F9CEFA017}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FFEF1D8-7574-4516-9D5F-7B1F9CEFA017}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E9A764B-99D8-4C02-A211-6586A2469628}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E9A764B-99D8-4C02-A211-6586A2469628}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E9A764B-99D8-4C02-A211-6586A2469628}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E9A764B-99D8-4C02-A211-6586A2469628}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B461145-5DFD-43DC-BE15-8FF70808E225}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B461145-5DFD-43DC-BE15-8FF70808E225}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B461145-5DFD-43DC-BE15-8FF70808E225}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B461145-5DFD-43DC-BE15-8FF70808E225}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9D97229C-13D8-4D9F-9DB7-5D84B6CFB066}
+	EndGlobalSection
+EndGlobal
